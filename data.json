@@ -1,0 +1,70 @@
+{
+  "cv": {
+    "name": "Jack Reacher (no middle name)",
+    "born": "29 October",
+    "education": "US Army base schools in Europe and Far East; West Point Military Academy",
+    "languages": "Fluent English and French, passable Spanish",
+    "height": "6 feet 5 inches / 1.95 metres",
+    "size": "50inch / 127cm chest, 3XLT coat, 37inch / 95cm inside leg",
+    "eyes": "blue",
+    "distinguishing_marks": "Scar on corner of left eye, Scar on upper lip",
+    "special_skills": "Small-arms expert, outstanding on all man-portable weaponry and hand-to-hand combat",
+    "service": "US Military Police, thirteen years; first CO of the 110th Division; demoted from Major to Captain after six years; mustered out with rank of Major after seven",
+    "service_awards": "Top row: Silver Star, Defense Superior Service Medal Legion of Merit. Middle row: Soldier's Medal, Bronze Star, Purple Heart. Bottom row: 'Junk awards'",
+    "family": "Mother: Josephine Mouter Reacher, French national; Father: Career US Marine, served in Korea and Vietnam; Brother: Joe, five years in US Military Intelligence, Treasury Dept.",
+    "what_he_does_not_have": "Drivers license; credit cards; federal benefits; tax returns; dependents"
+  },
+  "rules": {
+    "Be prepared": [
+      "Never count on anything except surprise and unpredictability and danger",
+      "Ring doorbells with your knuckles or elbows to avoid leaving fingerprints",
+      "Sit in diners or bars with your back to the wall so you cannot be surprised from behind",
+      "Walk up the edge of stairs to minimize the chances of loud creaks. Stairs squeak at their centres where they're weakest",
+      "Go to bed fully clothed so you are always ready for action",
+      "Never look through spy holes in doors.Someone could be on the other side waiting to see the glass darken and shoot you in the eye",
+      "Always lift a door handle upwards. If a door squeaks it's because it's dropped on its hinges. Upward pressure helps",
+      "Climb through a hole feet first. If there's an axe or a bullet waiting, better to take it in the legs than the head",
+      "If someone's likely to shoot at you, plant yourself in the middle of a restaurant full of people",
+      "Never trust a weapon you haven't personally test-fired",
+      "Before you use a car to commit a crime, get it cleaned thoroughly, inside and out, twice, to make sure you leave no DNA",
+      "Always have a penny in your pocket, you never know when you're going to need it to unscrew a pair of licence plates",
+      "If you are climbing up towards a trapdoor into an uncertain situation, catapult yourself up to the last eighteen feet as fast as you can"
+    ],
+    "Breaking and entering": [
+      "First thing to do before attacking a lock is to check it's not already open. Nothing will make you feel stupider than picking a lock that's not locked.",
+      "The bigger and more ornate the lock, the easier it is to pick.",
+      "Iron bars protecting a window can be forced open with a tyre iron. Force it into the siding next to one of the screws. Make a shallow dent in the metal, shove the iron in sideways and under the bars, and haul on it until it gives.",
+      "For a door with a glass panel, use the sole of your shoe to break a hole in the glass, then reach through to the handle.",
+      "To kick a door down: take a run towards the door, making sure to stay upright, and with your dominant leg kick the area below the doorknob hard, using your sole or your heel"
+    ],
+    "Choose your weapons": [
+      "Next to a shotgun, a pool cue is the best weapon in a fight",
+      "A handgun at two hundred feet is the same thing as crossing your fingers and making a wish",
+      "No point in having a weapon at all unless it's ready for instant use",
+      "Don't trust a .38 calibre revolver. You can't rely on them to put a guy down",
+      "A chisel plunged into the back of your head is going to seriously ruin your day",
+      "How to use a cigarette as an effective weapon? Take quick deep pulls to heat the coal on the end of the cigarette up to a couple of thousand degrees. When it has lengthened to a point like an arrow, apply quickly to a vulnerable part of the body. Such as an eye.",
+      "Rolls of quarters in your fist - good old-fashioned technology",
+      "Choose the weapon you know for sure is in working order",
+      "The longer a barrel the straighter it shoots",
+      "A cup of hot coffee is also a weapon in the right hands",
+      "The best place to get hold of a random untraceable gun is to steal it from someone who already stole it. That way there are no official comebacks",
+      "Keep a gun with a single shell locked in the chamber and all the other bullets loose. More jams are caused by tired magazine springs than any other single reason",
+      "Creating a weapon from a ceramic bathroom tile. Sharpen it into the shape of a knife. A bathroom tile, being entirely ceramic, is harder than anything except a diamond. Harder than steel, sharper than steel. And it won't trigger a metal detector."
+    ]
+  },
+  "quotes by Reacher": [
+    "Hope for the best, plan for the worst",
+    "We're making an omelette here... we're going to have to break some eggs",
+    "Optimism is good. Blind faith is not.",
+    "Most guys who don't check new equipment are still alive, but by no means all of them.",
+    "The less I relax, the luckier I get",
+    "Get a problem, solve a problem.",
+    "A magazine he knew to be full, in a gun he knew to be working. A sensible step for a man who planned to live through the next five minutes!",
+    "Twelve-gauge lead shot settles most disputes at the first time of asking."
+  ],
+  "things you wil never hear Reacher say": [
+    "Sorry, I've forgotten my watch",
+    "Fill in an insurence form"
+  ]
+}
